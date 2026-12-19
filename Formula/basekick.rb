@@ -5,34 +5,34 @@
 #
 # GENERATED FILE: rendered by Basekick-Labs/basekick-cli's publish workflow
 # (render-formula.sh) from its basekick.rb.tmpl and the signed SHA256SUMS of
-# release 0.1.0. Don't edit by hand: the next release replaces it.
+# release 0.1.1. Don't edit by hand: the next release replaces it.
 #
 # Install:  brew install basekick-labs/tap/basekick
 class Basekick < Formula
   desc "Basekick's CLI and MCP server: a cloud your coding agent operates"
   homepage "https://basekick.ai"
-  version "0.1.0"
+  version "0.1.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.0/basekick_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1e80a09446d6e16f412a0330147197977e032988295ff6c67c83cdaaa9d0a0a6"
+      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.1/basekick_0.1.1_darwin_arm64.tar.gz"
+      sha256 "bba7909620f77050185a5124d8639131469433f85e1f4fe47d514d6e1d589f04"
     end
     on_intel do
-      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.0/basekick_0.1.0_darwin_amd64.tar.gz"
-      sha256 "210d38c64c509dc57c87f30cea6eaa520aa1d5cc039ffc874adf8a8292939545"
+      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.1/basekick_0.1.1_darwin_amd64.tar.gz"
+      sha256 "b2f1ff6945adfb1845cae750476dbcf9e59bdf75825538ae8383f45c51c1aedf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.0/basekick_0.1.0_linux_arm64.tar.gz"
-      sha256 "c51d29ce512ec330a2b7888ac6a83562bdf27186cf1115b8a31d18d61f0bedc3"
+      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.1/basekick_0.1.1_linux_arm64.tar.gz"
+      sha256 "c6b11d10f7962d13b049c61343c1d696d1d303e239fb23d953338c21c9c0ae0f"
     end
     on_intel do
-      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.0/basekick_0.1.0_linux_amd64.tar.gz"
-      sha256 "18df096974f4ac9a07475c8b38a55c32ac333ffd3a70b42c8e344b9619eebbd2"
+      url "https://github.com/Basekick-Labs/basekick-cli/releases/download/v0.1.1/basekick_0.1.1_linux_amd64.tar.gz"
+      sha256 "9b6aaa12fd79ab7309bfbee601052f5ffbe1849c0c8c8186ccef04c1faa072fd"
     end
   end
 
